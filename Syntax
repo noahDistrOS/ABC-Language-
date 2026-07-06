@@ -1,0 +1,36 @@
+ABC Syntax History
+
+v0.1 Initial 
+
+goto  - jumps to a specific line
+if - checks a condition
+print - prints text to a console or screen
+#include - includes file
+inline - inline C++ or ASM
+mlt - multiply
+div - divide
+add - add
+sub - subtract
+plusplus - used for inline C++
+asm - used for inline asm
+return - same as C++
+int - same as c++
+stop - stops execution 
+continue - continue execution
+i(value) - same as pragma in c++. i = include 
+then - executes a block of code if a condition is true
+else - executes a block of code if the condition is false 
+variable - variable declaration
+constant - constant declaration
+repeat - repeats a block of code a certain number of times
+printsc - prints text to the screen
+printfile - prints text to a file
+calculate - performs a calculation
+value - used to check the value of a operation
+// - used for comments
+call - calls a function or int 
+store - stores a value in a variable. used for results and calculations 
+wait - waits for a certain amount of time
+repeat - Repeats execution of code 
+private - used for private functions, all functions are by default public.
+function - used for functions. 
